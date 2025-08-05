@@ -120,7 +120,7 @@ export default function App() {
         </View>
         <View style={styles.inputWrapper}>
           <Text style={styles.heading}>Include lowercase</Text>
-          <BouncyCheckbox
+          <BouncyCheckbox style={styles.Bouncycheckbox}
           useBuiltInState
           isChecked={lowerCase}
           onPress={() => setLowerCase(!lowerCase)}
@@ -129,7 +129,7 @@ export default function App() {
         </View>
         <View style={styles.inputWrapper}>
           <Text style={styles.heading}>Include uppercase</Text>
-          <BouncyCheckbox
+          <BouncyCheckbox style={styles.Bouncycheckbox2}
           useBuiltInState
           isChecked={upperCase}
           onPress={() => setupperCase(!upperCase)}
@@ -138,7 +138,7 @@ export default function App() {
         </View>
         <View style={styles.inputWrapper}>
           <Text style={styles.heading}>Include numbers</Text>
-          <BouncyCheckbox
+          <BouncyCheckbox style={styles.Bouncycheckbox3}
           useBuiltInState
           isChecked={numbers}
           onPress={() => setNumbers(!numbers)}
@@ -147,7 +147,7 @@ export default function App() {
         </View>
         <View style={styles.inputWrapper}>
           <Text style={styles.heading}>Include symbols</Text>
-          <BouncyCheckbox
+          <BouncyCheckbox style={styles.Bouncycheckbox4}
           useBuiltInState
           isChecked={symbols}
           onPress={() => setSymbols(!symbols)}
@@ -233,6 +233,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderRadius: 4,
     borderColor: '#FFFFFF',
+    color:'#ffffff'
   },
   errorText: {
     fontSize: 12,
@@ -248,6 +249,7 @@ const styles = StyleSheet.create({
     borderRadius: 8,
     marginHorizontal: 8,
     backgroundColor: '#5DA3FA',
+    marginTop:20,
   },
   primaryBtnTxt: {
     color: '#fff',
@@ -260,9 +262,11 @@ const styles = StyleSheet.create({
     borderRadius: 8,
     marginHorizontal: 8,
     backgroundColor: '#CAD5E2',
+    marginTop:20,
   },
   secondaryBtnTxt: {
     textAlign: 'center',
+    paddingTop:8
   },
   card: {
     padding: 12,
@@ -279,6 +283,8 @@ const styles = StyleSheet.create({
     shadowColor: '#333',
     shadowOpacity: 0.2,
     shadowRadius: 2,
+    marginTop:55,
+    borderRadius:10,
   },
   generatedPassword: {
     fontSize: 22,
@@ -286,4 +292,17 @@ const styles = StyleSheet.create({
     marginBottom: 12,
     color:'#000'
   },
+  Bouncycheckbox:{
+    paddingLeft:210,
+  },
+  Bouncycheckbox2:{
+    paddingLeft:208,
+  },
+  Bouncycheckbox3:{
+    paddingLeft:218.5,
+  },
+  Bouncycheckbox4:{
+    paddingLeft: 220.25
+  },
+  
 });
